@@ -3726,19 +3726,19 @@
   },
   {
     "id": "the-art-of-loving-05",
-    "episode_number": null,
+    "episode_number": 194,
     "series_number": 15,
     "track_number": 5,
     "album_id": "the-art-of-loving",
     "track_title": "So Easy (To Fall in Love)",
-    "title": null,
-    "web_summary": null,
+    "title": "あなたを好きになるのは、簡単なこと",
+    "web_summary": "第5回は5曲目『So Easy (To Fall in Love)』。英国チャート2位、米国のポップ・ラジオで1位になったシングルです。本人は「あなたは恋をするのがとても簡単な人だと伝える歌」「初めてのデートに出かける人の背中を玄関先で押す歌」と語っています。",
     "key_points": [],
     "album_role": null,
-    "audio_file": null,
+    "audio_file": "audio/episode_194_2026-11-30.mp3",
     "duration": null,
-    "published": null,
-    "status": "upcoming"
+    "published": "2026-11-30",
+    "status": "published"
   },
   {
     "id": "the-art-of-loving-06",
