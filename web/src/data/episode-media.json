@@ -1190,15 +1190,35 @@
     "apple_music_track_id": "1817609407"
   },
   "the-art-of-loving-04": {
-    "podcast_urls": {},
+    "podcast_urls": {
+      "apple_podcasts": "https://podcasts.apple.com/jp/podcast/id6794883065?i=1000804881803"
+    },
     "apple_music_track_id": "1817609416"
   },
   "the-art-of-loving-05": {
-    "podcast_urls": {},
+    "podcast_urls": {
+      "apple_podcasts": "https://podcasts.apple.com/jp/podcast/id6794883065?i=1000804882745"
+    },
     "apple_music_track_id": "1817609507"
   },
   "the-art-of-loving-06": {
-    "podcast_urls": {},
+    "podcast_urls": {
+      "apple_podcasts": "https://podcasts.apple.com/jp/podcast/id6794883065?i=1000804885162"
+    },
     "apple_music_track_id": "1817609508"
+  },
+  "the-art-of-loving-07": {
+    "podcast_urls": {
+      "apple_podcasts": "https://podcasts.apple.com/jp/podcast/id6794883065?i=1000805506797"
+    },
+    "apple_music_track_id": "1817609509"
+  },
+  "the-art-of-loving-08": {
+    "podcast_urls": {},
+    "apple_music_track_id": "1817609510"
+  },
+  "the-art-of-loving-09": {
+    "podcast_urls": {},
+    "apple_music_track_id": "1817609512"
   }
 }
