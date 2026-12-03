@@ -1,7 +1,7 @@
 """Fish Audio APIで台本テキストを音声化するモジュール。
 
 長文はチャンク分割して個別に音声化し、pydubで結合する。
-モデルは必ず s2.1-pro-free(完全無料・フェアユース)を指定する。
+モデルは無料・フェアユース枠のみを使う(既定は s3-pro-free、失敗時は s2.1-pro-free で作り直す)。
 TTSが読み間違える固有名詞は pronunciation_dict.json の読み仮名に置換してから送信する。
 """
 import io
@@ -142,8 +142,21 @@ class FishAudioGenerator(AudioGenerator):
         logger.info("音声を保存しました: %s (%.1f KB)", output_path, output_path.stat().st_size / 1024)
         return output_path
 
-    @retry_with_backoff
     def _synthesize_chunk(self, text: str) -> bytes:
+        model = config.FISH_AUDIO_MODEL
+        try:
+            return self._request_chunk(text, model)
+        except requests.HTTPError as e:
+            fallback = config.FISH_AUDIO_FALLBACK_MODEL
+            status = e.response.status_code if e.response is not None else None
+            # 認証・残高の問題はモデルを替えても直らないので、そのまま失敗させる
+            if not fallback or fallback == model or status in (401, 402, 403):
+                raise
+            logger.warning("モデル %s が失敗(%s)。%s で作り直します", model, status, fallback)
+            return self._request_chunk(text, fallback)
+
+    @retry_with_backoff
+    def _request_chunk(self, text: str, model: str) -> bytes:
         payload: dict = {
             "text": text,
             "format": "mp3",
@@ -158,8 +171,8 @@ class FishAudioGenerator(AudioGenerator):
                 headers={
                     "Authorization": f"Bearer {self.api_key}",
                     "Content-Type": "application/json",
-                    # 【重要】モデル指定は必ず s2.1-pro-free(ヘッダーで指定する仕様)
-                    "model": config.FISH_AUDIO_MODEL,
+                    # 【重要】モデルはヘッダーで指定する仕様。無料枠(*-free)のみ使う
+                    "model": model,
                 },
                 json=payload,
                 timeout=300,
@@ -172,6 +185,7 @@ class FishAudioGenerator(AudioGenerator):
                 f"Fish Audio API {response.status_code}: {response.text[:200]}"
             )
         response.raise_for_status()
+        logger.info("Fish Audio モデル %s で %d 文字を音声化しました", model, len(text))
         return response.content
 
     @staticmethod
