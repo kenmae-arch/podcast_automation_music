@@ -3790,19 +3790,19 @@
   },
   {
     "id": "the-art-of-loving-09",
-    "episode_number": null,
+    "episode_number": 198,
     "series_number": 15,
     "track_number": 9,
     "album_id": "the-art-of-loving",
     "track_title": "Loud",
-    "title": null,
-    "web_summary": null,
+    "title": "静けさの中で、声があふれ出す",
+    "web_summary": "第9回は9曲目『Loud』。指で弾かれるギターと弦だけの削ぎ落とされた音の中で、本人の声が抑えきれずに大きくなっていく一曲です。評者たちが「むき出しの感情」「浄化の叫び」と呼んだ歌声。肩の力の抜けた歌い手が初めて声を張り上げる瞬間を、感情をあふれさせることもまた愛の行いだ、という視点から聴きます。",
     "key_points": [],
     "album_role": null,
-    "audio_file": null,
+    "audio_file": "audio/episode_198_2026-12-03.mp3",
     "duration": null,
-    "published": null,
-    "status": "upcoming"
+    "published": "2026-12-03",
+    "status": "published"
   },
   {
     "id": "the-art-of-loving-10",
