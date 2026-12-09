@@ -3838,18 +3838,18 @@
   },
   {
     "id": "the-art-of-loving-12",
-    "episode_number": null,
+    "episode_number": 201,
     "series_number": 15,
     "track_number": 12,
     "album_id": "the-art-of-loving",
     "track_title": "I've Seen It",
-    "title": null,
-    "web_summary": null,
+    "title": "【最終回】愛を、見たことがある",
+    "web_summary": "第15弾Olivia Dean『The Art of Loving』(2025)の最終回は、12曲目『I've Seen It』。ある夜遅く書かれた、愛という言葉を一度も使わずに愛を語る歌です。",
     "key_points": [],
     "album_role": null,
-    "audio_file": null,
+    "audio_file": "audio/episode_201_2026-12-09.mp3",
     "duration": null,
-    "published": null,
-    "status": "upcoming"
+    "published": "2026-12-09",
+    "status": "published"
   }
 ]
