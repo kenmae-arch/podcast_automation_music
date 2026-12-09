@@ -3822,19 +3822,19 @@
   },
   {
     "id": "the-art-of-loving-11",
-    "episode_number": null,
+    "episode_number": 200,
     "series_number": 15,
     "track_number": 11,
     "album_id": "the-art-of-loving",
     "track_title": "A Couple Minutes",
-    "title": null,
-    "web_summary": null,
+    "title": "半世紀前のギターと、ほんの数分の愛",
+    "web_summary": "第11回は11曲目『A Couple Minutes』。1970年代初めのHot Chocolate「We Had True Love(本当の愛があった)」のギターの音型を借りたシングルです。古いレコードの空気が混ざる温かい響きと、「ほんの数分」という題名。",
     "key_points": [],
     "album_role": null,
-    "audio_file": null,
+    "audio_file": "audio/episode_200_2026-12-09.mp3",
     "duration": null,
-    "published": null,
-    "status": "upcoming"
+    "published": "2026-12-09",
+    "status": "published"
   },
   {
     "id": "the-art-of-loving-12",

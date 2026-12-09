@@ -13,7 +13,7 @@
       <link>https://albumatlas.jp</link>
     </image>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 03:47:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:52:47 +0000</lastBuildDate>
     <itunes:author>Album Deep Dive</itunes:author>
     <itunes:category text="Music"/>
     <itunes:image href="https://media.albumatlas.jp/cover-v2.jpg"/>
@@ -23,6 +23,14 @@
       <itunes:name>Album Deep Dive</itunes:name>
       <itunes:email>k-maekawa-9jt@eagle.sophia.ac.jp</itunes:email>
     </itunes:owner>
+    <item>
+      <title>Olivia Dean『The Art of Loving』全曲解説 #11 半世紀前のギターと、ほんの数分の愛『A Couple Minutes』</title>
+      <description>海外アーティストの名盤を1曲ずつ深掘りするポッドキャスト。第15弾はOlivia Dean『The Art of Loving』(2025)。第11回は11曲目『A Couple Minutes』。1970年代初めのHot Chocolate「We Had True Love(本当の愛があった)」のギターの音型を借りたシングルです。古いレコードの空気が混ざる温かい響きと、「ほんの数分」という題名。愛の行いの小さな単位と、録音や歌として次の世代へ受け継がれていく愛について考えます。</description>
+      <guid isPermaLink="false">https://albumatlas.jp/audio/episode_200_2026-12-09.mp3</guid>
+      <enclosure url="https://media.albumatlas.jp/audio/episode_200_2026-12-09.mp3" length="3658021" type="audio/mpeg"/>
+      <pubDate>Wed, 09 Dec 2026 03:52:47 +0000</pubDate>
+      <itunes:image href="https://media.albumatlas.jp/art/artofloving.jpg"/>
+    </item>
     <item>
       <title>Olivia Dean『The Art of Loving』全曲解説 #10 よちよちと、確かに前へ『Baby Steps』</title>
       <description>海外アーティストの名盤を1曲ずつ深掘りするポッドキャスト。第15弾はOlivia Dean『The Art of Loving』(2025)。第10回は10曲目『Baby Steps』。大切な人を失ったあとで、もう一度自分の足で立とうとする歌として聴かれているシングルです。いちばん大きな声を出した前曲のあと、ふたたび穏やかな響きへ。大きく立ち直るのではなく、今日できた小さな一歩を積み重ねることを、毎日の繰り返しで身につける「自分を愛する技術」として解説します。</description>
