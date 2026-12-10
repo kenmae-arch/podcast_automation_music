@@ -3854,19 +3854,19 @@
   },
   {
     "id": "pet-sounds-01",
-    "episode_number": null,
+    "episode_number": 202,
     "series_number": 16,
     "track_number": 1,
     "album_id": "pet-sounds",
     "track_title": "Wouldn't It Be Nice",
-    "title": null,
-    "web_summary": null,
+    "title": "まだ来ない未来への、明るい憧れ",
+    "web_summary": "新シリーズ開幕。番組ホームページに届いた2度目のリスナー・リクエスト作品です。海と太陽のバンドの中心にいたBrian Wilsonが、ツアーを離れてスタジオに残り、『Rubber Soul』に刺激されて作り上げた1966年の一枚。",
     "key_points": [],
     "album_role": null,
-    "audio_file": null,
+    "audio_file": "audio/episode_202_2026-12-10.mp3",
     "duration": null,
-    "published": null,
-    "status": "upcoming"
+    "published": "2026-12-10",
+    "status": "published"
   },
   {
     "id": "pet-sounds-02",
