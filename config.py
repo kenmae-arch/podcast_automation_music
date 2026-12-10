@@ -28,11 +28,11 @@ GROQ_MODEL = os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile")
 
 # --- TTS設定 ---
 # 【重要】完全無料・フェアユースのモデルだけを使うこと(有料の s3-pro などは指定しない)。
-# s3-pro-free は S3 Pro と同じモデルを無料で使える枠で、s2.1-pro-free の後継(2026-12〜)。
-# 速度保証はないが、このポッドキャストのような一括生成には問題ない。
-FISH_AUDIO_MODEL = os.getenv("FISH_AUDIO_MODEL", "s3-pro-free")
-# S3側で受け付けられなかった場合に、そのチャンクだけ旧モデルで作り直す。
-FISH_AUDIO_FALLBACK_MODEL = "s2.1-pro-free"
+# 2026-12-03〜09 に s3-pro-free を試したが、声の印象がこの番組に合わず s2.1-pro-free に戻した
+# (第15弾#7〜#12 = 通算196〜201回だけが S3 で生成されている)。
+FISH_AUDIO_MODEL = os.getenv("FISH_AUDIO_MODEL", "s2.1-pro-free")
+# 指定モデルが受け付けられなかった場合に作り直すモデル。空なら作り直さない。
+FISH_AUDIO_FALLBACK_MODEL = os.getenv("FISH_AUDIO_FALLBACK_MODEL", "")
 FISH_AUDIO_API_URL = "https://api.fish.audio/v1/tts"
 # 任意: 使いたい音声のリファレンスID(Fish Audioのボイスライブラリから取得)
 FISH_AUDIO_REFERENCE_ID = os.getenv("FISH_AUDIO_REFERENCE_ID", "")

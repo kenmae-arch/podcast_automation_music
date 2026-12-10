@@ -1226,15 +1226,33 @@
     "apple_music_track_id": "1817609512"
   },
   "the-art-of-loving-10": {
-    "podcast_urls": {},
+    "podcast_urls": {
+      "apple_podcasts": "https://podcasts.apple.com/jp/podcast/id6794883065?i=1000806492722"
+    },
     "apple_music_track_id": "1817609513"
   },
   "the-art-of-loving-11": {
-    "podcast_urls": {},
+    "podcast_urls": {
+      "apple_podcasts": "https://podcasts.apple.com/jp/podcast/id6794883065?i=1000806492803"
+    },
     "apple_music_track_id": "1817609514"
   },
   "the-art-of-loving-12": {
-    "podcast_urls": {},
+    "podcast_urls": {
+      "apple_podcasts": "https://podcasts.apple.com/jp/podcast/id6794883065?i=1000806492786"
+    },
     "apple_music_track_id": "1817609516"
+  },
+  "pet-sounds-01": {
+    "podcast_urls": {},
+    "apple_music_track_id": "1440841243"
+  },
+  "pet-sounds-02": {
+    "podcast_urls": {},
+    "apple_music_track_id": "1440841248"
+  },
+  "pet-sounds-03": {
+    "podcast_urls": {},
+    "apple_music_track_id": "1440841249"
   }
 }
