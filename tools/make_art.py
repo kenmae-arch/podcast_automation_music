@@ -1266,6 +1266,76 @@ def make_art_of_loving():
     return grain(img, 0.05)
 
 
+def make_pet_sounds():
+    """夕暮れの太平洋。浜辺には誰もいない。崖の上の家に、窓がひとつだけ灯っている。
+
+    空には、何本もの細い波形が重なり合って横に流れる=何十もの楽器と声を重ねた編曲。
+    海と太陽のバンドが、浜辺を離れ、部屋の中で心の中の音を組み立てた作品を、
+    人のいない浜と、ひとつの灯った窓で言う図案。
+    実在のジャケット(動物園で動物と並ぶメンバーの写真)は複製しない。
+    色は夕焼けの珊瑚色＋1960年代の青緑＋芥子色。"""
+    img = vgradient([
+        (0.00, (40, 70, 96)), (0.30, (88, 118, 138)), (0.50, (222, 150, 120)),
+        (0.62, (246, 196, 130)), (0.64, (34, 84, 100)), (0.80, (20, 54, 70)), (1.00, (14, 38, 50)),
+    ])
+    horizon = S * 0.63
+    glow(img, S * 0.36, horizon, S * 0.30, (255, 214, 150), falloff=2.0)
+    d = ImageDraw.Draw(img)
+    # 沈む太陽
+    d.ellipse([S * 0.30, horizon - S * 0.06, S * 0.42, horizon + S * 0.06], fill=(252, 214, 150))
+    d.rectangle([0, horizon, S, S * 0.80], fill=(34, 84, 100))
+
+    # 空の波形(重なり合う編曲)
+    waves = Image.new("RGBA", (S, S), (0, 0, 0, 0))
+    wd = ImageDraw.Draw(waves)
+    cols = [(246, 236, 214), (252, 200, 140), (180, 222, 214), (238, 170, 150), (214, 196, 110)]
+    rnd = random.Random(1966)          # 発表年で固定
+    for k in range(13):                # 13曲
+        y0 = S * (0.10 + k * 0.030)
+        f1, f2, ph = rnd.uniform(2, 7), rnd.uniform(9, 17), rnd.uniform(0, 6.3)
+        amp = S * rnd.uniform(0.004, 0.012)
+        pts = [(x, y0 + amp * math.sin(x / S * f1 * math.pi + ph) + amp * 0.4 * math.sin(x / S * f2 * math.pi))
+               for x in range(int(S * 0.06), int(S * 0.94), 6)]
+        c = cols[k % len(cols)]
+        wd.line(pts, fill=(*c, 150), width=5)
+    img = Image.alpha_composite(img.convert("RGBA"), waves).convert("RGB")
+    d = ImageDraw.Draw(img)
+
+    # 海面のきらめき
+    for i in range(40):
+        y = horizon + S * 0.006 + i * S * 0.004
+        w = S * (0.02 + 0.006 * i)
+        d.line([S * 0.36 - w, y, S * 0.36 + w, y], fill=(250, 210, 150), width=2)
+
+    # 右の崖と家、灯った窓ひとつ
+    dark = (16, 28, 36)
+    d.polygon([(S * 0.66, S * 0.80), (S * 0.70, horizon - S * 0.02), (S * 0.78, horizon - S * 0.07),
+               (S, horizon - S * 0.09), (S, S * 0.80)], fill=dark)
+    hx, hy = S * 0.84, horizon - S * 0.085
+    d.rectangle([hx - S * 0.05, hy - S * 0.05, hx + S * 0.05, hy], fill=dark)
+    d.polygon([(hx - S * 0.062, hy - S * 0.05), (hx, hy - S * 0.09), (hx + S * 0.062, hy - S * 0.05)], fill=dark)
+    d.rectangle([hx - S * 0.016, hy - S * 0.034, hx + S * 0.010, hy - S * 0.012], fill=(255, 214, 140))
+    glow(img, hx, hy - S * 0.023, S * 0.05, (255, 200, 120), falloff=2.6)
+    d = ImageDraw.Draw(img)
+
+    # 手前の浜(誰もいない)
+    d.polygon([(0, S * 0.80), (0, S * 0.74), (S * 0.30, S * 0.765), (S * 0.66, S * 0.80)], fill=(196, 160, 120))
+    d.rectangle([0, S * 0.80, S, S], fill=(18, 40, 50))
+    d.line([0, S * 0.80, S, S * 0.80], fill=(246, 196, 130), width=4)
+
+    cream, coral, muted = (248, 238, 220), (246, 170, 130), (150, 176, 180)
+    Stack(d, S * 0.040).text("SERIES 16", font(F_FUTURA, 58, 0), (236, 236, 228), tracking=40)
+    s = Stack(d, S * 0.828)
+    s.text("THE BEACH BOYS", font(F_FUTURA, 86, 0), coral, tracking=52)
+    s.gap(52).text("PET SOUNDS", font(F_DIDOT, 196, 2), cream, tracking=18)
+    s.gap(56).rule(S * 0.080, (80, 120, 128), 3).gap(46)
+    s.text("全曲解説", font(F_JP, 72, 0), muted, tracking=26)
+    print("  pet_sounds type bottom:", int(s.y))
+
+    vignette(img, 0.45, 0.86)
+    return grain(img, 0.06)
+
+
 def save(img, path, quality=88):
     path.parent.mkdir(parents=True, exist_ok=True)
     img.save(path, "JPEG", quality=quality, subsampling=1, optimize=True, progressive=True)
@@ -1288,3 +1358,4 @@ if __name__ == "__main__":
     save(make_homogenic(), OUT / "art" / "homogenic.jpg")
     save(make_1989(), OUT / "art" / "1989.jpg")
     save(make_art_of_loving(), OUT / "art" / "artofloving.jpg")
+    save(make_pet_sounds(), OUT / "art" / "petsounds.jpg")

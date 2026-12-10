@@ -34,6 +34,7 @@ SERIES = {
     "homogenic": {"image": "art/homogenic.jpg", "tracks": 10, "year": 1997},
     "taylor-swift-1989": {"image": "art/1989.jpg", "tracks": 13, "year": 2014},
     "the-art-of-loving": {"image": "art/artofloving.jpg", "tracks": 12, "year": 2025},
+    "pet-sounds": {"image": "art/petsounds.jpg", "tracks": 13, "year": 1966},
 }
 
 TRACK_TITLES = {
@@ -202,6 +203,14 @@ TRACK_TITLES = {
         "The Art of Loving (Intro)", "Nice to Each Other", "Lady Lady", "Close Up",
         "So Easy (To Fall in Love)", "Let Alone the One You Love", "Man I Need",
         "Something Inbetween", "Loud", "Baby Steps", "A Couple Minutes", "I've Seen It",
+    ],
+    # オリジナル(1966)の13曲の曲順。配信のモノ/ステレオ併録版や別テイク入りの版は扱わない。
+    "pet-sounds": [
+        "Wouldn't It Be Nice", "You Still Believe in Me", "That's Not Me",
+        "Don't Talk (Put Your Head on My Shoulder)", "I'm Waiting for the Day",
+        "Let's Go Away for Awhile", "Sloop John B", "God Only Knows",
+        "I Know There's an Answer", "Here Today", "I Just Wasn't Made for These Times",
+        "Pet Sounds", "Caroline, No",
     ],
 }
 

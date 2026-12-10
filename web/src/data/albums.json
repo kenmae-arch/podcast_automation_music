@@ -1,5 +1,54 @@
 [
   {
+    "id": "pet-sounds",
+    "series_number": 16,
+    "artist_name": "The Beach Boys",
+    "album_title": "Pet Sounds",
+    "release_year": 1966,
+    "genre": "ポップ／バロック・ポップ",
+    "language": "英語",
+    "country": "アメリカ",
+    "episode_count": 13,
+    "published_count": 0,
+    "status": "in_progress",
+    "introduction": "1966年5月16日にCapitol Recordsから発表された、The Beach Boysの11枚目のスタジオ・アルバム。全13曲。制作・編曲・作曲の中心はBrian Wilsonで、作詞にはコピーライターのTony Asherが加わりました。演奏の多くはロサンゼルスのセッション・ミュージシャンたちが担い、バンドの仲間は主に声で参加しています。米Billboardで10位、英国で2位。",
+    "cultural_context": "海と太陽と車を歌うバンドとして人気を集めていたThe Beach Boysが、その明るいイメージから大きく踏み出した作品です。ツアーを離れてスタジオに残ったBrian Wilsonが、何十もの楽器と声を重ね、若さの喜びと不安を繊細な響きで描きました。今では史上最高のアルバムのひとつとして挙げられることが多く、2026年に発売60周年を迎えました。",
+    "selection_reason": "番組ホームページのリクエスト・フォームに届いた、2度目のリスナー・リクエスト作品です。「歴史的名盤でいまだに多くの人に愛されているが、よく考えると詳細まで知らない」というリクエストの理由が、この番組の趣旨そのものでした。",
+    "editorial_theme": "浜辺のバンドが、心の中の音を鳴らす。",
+    "listening_points": [
+      {
+        "kind": "fact",
+        "heading": "浜辺を離れ、スタジオに残った人",
+        "body": "Brian Wilsonはツアーへの同行をやめ、スタジオでの作曲と制作に専念しました。メンバーが日本などへのツアーに出ているあいだに、多くの曲の骨組みが作られています。"
+      },
+      {
+        "kind": "fact",
+        "heading": "何十もの楽器と声",
+        "body": "アコーディオン、弦、管、打楽器、自転車のベルまで。ロック・バンドの編成を越えた楽器と、重ねられたコーラスで組み立てられています。"
+      },
+      {
+        "kind": "reading",
+        "heading": "若さの喜びと、不安",
+        "body": "このシリーズでは、恋の始まりの高揚と、大人になりきれない心細さを、誰も聴いたことのない響きで包んだ作品として読み解きます。"
+      }
+    ],
+    "original_artwork": {
+      "src": "art/petsounds.jpg",
+      "alt": "The Beach Boys『Pet Sounds』全曲解説シリーズのアートワーク"
+    },
+    "related_album_ids": [
+      "velvet-underground-nico",
+      "the-art-of-loving",
+      "discovery"
+    ],
+    "related_reason": "後の作り手たちに受け継がれた1960年代の作品として",
+    "accent": "#F6AA82",
+    "apple_music": {
+      "album_id": "1440841241",
+      "slug": "pet-sounds"
+    }
+  },
+  {
     "id": "the-art-of-loving",
     "series_number": 15,
     "artist_name": "Olivia Dean",
