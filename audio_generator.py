@@ -1,7 +1,7 @@
 """Fish Audio APIで台本テキストを音声化するモジュール。
 
 長文はチャンク分割して個別に音声化し、pydubで結合する。
-モデルは無料・フェアユース枠のみを使う(既定は s3-pro-free、失敗時は s2.1-pro-free で作り直す)。
+モデルは無料・フェアユース枠のみを使う(既定は s2.1-pro-free)。
 TTSが読み間違える固有名詞は pronunciation_dict.json の読み仮名に置換してから送信する。
 """
 import io
