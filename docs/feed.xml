@@ -13,7 +13,7 @@
       <link>https://albumatlas.jp</link>
     </image>
     <language>ja</language>
-    <lastBuildDate>Thu, 10 Dec 2026 05:32:03 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 05:40:15 +0000</lastBuildDate>
     <itunes:author>Album Deep Dive</itunes:author>
     <itunes:category text="Music"/>
     <itunes:image href="https://media.albumatlas.jp/cover-v2.jpg"/>
@@ -23,6 +23,14 @@
       <itunes:name>Album Deep Dive</itunes:name>
       <itunes:email>k-maekawa-9jt@eagle.sophia.ac.jp</itunes:email>
     </itunes:owner>
+    <item>
+      <title>The Beach Boys『Pet Sounds』全曲解説 #2 偶然残った、子どものころのベル『You Still Believe in Me』</title>
+      <description>海外アーティストの名盤を1曲ずつ深掘りするポッドキャスト。第16弾はThe Beach Boys『Pet Sounds』(1966)。第2回は2曲目『You Still Believe in Me』。もとは「僕の子どものころ」という題で作られ、Tony Asherが新しい歌詞を書いた曲です。何度もがっかりさせたのに、それでも信じてくれる人への告白。ピアノの弦をはじいたような始まりと少年聖歌隊のような高い声、そして取り除けずに残った自転車のベルとラッパが語る、大人になりかけの心を解説します。</description>
+      <guid isPermaLink="false">https://albumatlas.jp/audio/episode_203_2026-12-10.mp3</guid>
+      <enclosure url="https://media.albumatlas.jp/audio/episode_203_2026-12-10.mp3" length="4527794" type="audio/mpeg"/>
+      <pubDate>Thu, 10 Dec 2026 05:40:15 +0000</pubDate>
+      <itunes:image href="https://media.albumatlas.jp/art/petsounds.jpg"/>
+    </item>
     <item>
       <title>The Beach Boys『Pet Sounds』全曲解説 #1 まだ来ない未来への、明るい憧れ『Wouldn't It Be Nice』</title>
       <description>海外アーティストの名盤を1曲ずつ深掘りするポッドキャスト。第16弾はThe Beach Boys『Pet Sounds』(1966)。新シリーズ開幕。番組ホームページに届いた2度目のリスナー・リクエスト作品です。海と太陽のバンドの中心にいたBrian Wilsonが、ツアーを離れてスタジオに残り、『Rubber Soul』に刺激されて作り上げた1966年の一枚。通し軸「浜辺のバンドが、心の中の音を鳴らす」を示し、早く大人になりたい若い恋人たちの夢を歌う1曲目『Wouldn't It Be Nice』を解説します。</description>
