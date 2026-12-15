@@ -3902,19 +3902,19 @@
   },
   {
     "id": "pet-sounds-04",
-    "episode_number": null,
+    "episode_number": 205,
     "series_number": 16,
     "track_number": 4,
     "album_id": "pet-sounds",
     "track_title": "Don't Talk (Put Your Head on My Shoulder)",
-    "title": null,
-    "web_summary": null,
+    "title": "言葉のかわりに、弦が語る",
+    "web_summary": "第4回は4曲目『Don't Talk (Put Your Head on My Shoulder)』。何も言わなくていい、ただ胸の鼓動を聴いていて、と語りかける歌です。",
     "key_points": [],
     "album_role": null,
-    "audio_file": null,
+    "audio_file": "audio/episode_205_2026-12-15.mp3",
     "duration": null,
-    "published": null,
-    "status": "upcoming"
+    "published": "2026-12-15",
+    "status": "published"
   },
   {
     "id": "pet-sounds-05",
