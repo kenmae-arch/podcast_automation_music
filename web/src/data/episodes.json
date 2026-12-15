@@ -3934,19 +3934,19 @@
   },
   {
     "id": "pet-sounds-06",
-    "episode_number": null,
+    "episode_number": 207,
     "series_number": 16,
     "track_number": 6,
     "album_id": "pet-sounds",
     "track_title": "Let's Go Away for Awhile",
-    "title": null,
-    "web_summary": null,
+    "title": "言葉を手放す、短い旅",
+    "web_summary": "第6回は6曲目『Let's Go Away for Awhile』。歌のない器楽曲で、もとのレコードではA面の最後に置かれていました。ブライアン・ウィルソンが「自分が作った中でいちばん満足のいく音楽」と語った2分あまりの曲です。",
     "key_points": [],
     "album_role": null,
-    "audio_file": null,
+    "audio_file": "audio/episode_207_2026-12-15.mp3",
     "duration": null,
-    "published": null,
-    "status": "upcoming"
+    "published": "2026-12-15",
+    "status": "published"
   },
   {
     "id": "pet-sounds-07",
