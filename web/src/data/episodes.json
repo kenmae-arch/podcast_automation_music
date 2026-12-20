@@ -3966,19 +3966,19 @@
   },
   {
     "id": "pet-sounds-08",
-    "episode_number": null,
+    "episode_number": 209,
     "series_number": 16,
     "track_number": 8,
     "album_id": "pet-sounds",
     "track_title": "God Only Knows",
-    "title": null,
-    "web_summary": null,
+    "title": "永遠を誓わない、いちばん美しい愛の歌",
+    "web_summary": "第8回は8曲目『God Only Knows』。史上最も美しい歌のひとつとして繰り返し名前が挙がる曲です。題に「神」を入れることがラジオで敬遠されるのを恐れ、米国ではシングルの裏面に回されました。",
     "key_points": [],
     "album_role": null,
-    "audio_file": null,
+    "audio_file": "audio/episode_209_2026-12-20.mp3",
     "duration": null,
-    "published": null,
-    "status": "upcoming"
+    "published": "2026-12-20",
+    "status": "published"
   },
   {
     "id": "pet-sounds-09",

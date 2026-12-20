@@ -13,7 +13,7 @@
       <link>https://albumatlas.jp</link>
     </image>
     <language>ja</language>
-    <lastBuildDate>Sun, 20 Dec 2026 06:19:16 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:23:46 +0000</lastBuildDate>
     <itunes:author>Album Deep Dive</itunes:author>
     <itunes:category text="Music"/>
     <itunes:image href="https://media.albumatlas.jp/cover-v2.jpg"/>
@@ -23,6 +23,14 @@
       <itunes:name>Album Deep Dive</itunes:name>
       <itunes:email>k-maekawa-9jt@eagle.sophia.ac.jp</itunes:email>
     </itunes:owner>
+    <item>
+      <title>The Beach Boys『Pet Sounds』全曲解説 #8 永遠を誓わない、いちばん美しい愛の歌『God Only Knows』</title>
+      <description>海外アーティストの名盤を1曲ずつ深掘りするポッドキャスト。第16弾はThe Beach Boys『Pet Sounds』(1966)。第8回は8曲目『God Only Knows』。史上最も美しい歌のひとつとして繰り返し名前が挙がる曲です。題に「神」を入れることがラジオで敬遠されるのを恐れ、米国ではシングルの裏面に回されました。いつも愛しているとは限らない、という意外な言葉から始まる正直な愛の歌を、フレンチ・ホルン、Carl Wilsonの澄んだ声、どこまでも続く輪唱とあわせて解説します。</description>
+      <guid isPermaLink="false">https://albumatlas.jp/audio/episode_209_2026-12-20.mp3</guid>
+      <enclosure url="https://media.albumatlas.jp/audio/episode_209_2026-12-20.mp3" length="4618492" type="audio/mpeg"/>
+      <pubDate>Sun, 20 Dec 2026 06:23:46 +0000</pubDate>
+      <itunes:image href="https://media.albumatlas.jp/art/petsounds.jpg"/>
+    </item>
     <item>
       <title>The Beach Boys『Pet Sounds』全曲解説 #7 海の歌なのに、家に帰りたい『Sloop John B』</title>
       <description>海外アーティストの名盤を1曲ずつ深掘りするポッドキャスト。第16弾はThe Beach Boys『Pet Sounds』(1966)。第7回は7曲目『Sloop John B』。アルバムで唯一、バハマに伝わる古い民謡をもとにした曲で、Al Jardineが持ち込み、いちばん早く録音が始まりました。先行シングルとして全米3位。楽器が止まり声だけが重なる合唱を聴きながら、「どこかへ出かけよう」で終わるA面の次に、ひどい旅だ、家に帰りたい、と歌うB面の始まりという曲順の妙と、浜辺のバンドの変化を解説します。</description>
