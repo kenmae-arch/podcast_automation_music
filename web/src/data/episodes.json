@@ -3982,19 +3982,19 @@
   },
   {
     "id": "pet-sounds-09",
-    "episode_number": null,
+    "episode_number": 210,
     "series_number": 16,
     "track_number": 9,
     "album_id": "pet-sounds",
     "track_title": "I Know There's an Answer",
-    "title": null,
-    "web_summary": null,
+    "title": "書き直された歌詞と、それぞれの答え",
+    "web_summary": "第9回は9曲目『I Know There's an Answer』。もとは「Hang On to Your Ego」という題で、Brian Wilsonの幻覚剤体験の影響を受けた歌詞でしたが、Mike Loveの反対で書き直されました。",
     "key_points": [],
     "album_role": null,
-    "audio_file": null,
+    "audio_file": "audio/episode_210_2026-12-20.mp3",
     "duration": null,
-    "published": null,
-    "status": "upcoming"
+    "published": "2026-12-20",
+    "status": "published"
   },
   {
     "id": "pet-sounds-10",
