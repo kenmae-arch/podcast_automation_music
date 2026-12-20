@@ -3950,19 +3950,19 @@
   },
   {
     "id": "pet-sounds-07",
-    "episode_number": null,
+    "episode_number": 208,
     "series_number": 16,
     "track_number": 7,
     "album_id": "pet-sounds",
     "track_title": "Sloop John B",
-    "title": null,
-    "web_summary": null,
+    "title": "海の歌なのに、家に帰りたい",
+    "web_summary": "第7回は7曲目『Sloop John B』。アルバムで唯一、バハマに伝わる古い民謡をもとにした曲で、Al Jardineが持ち込み、いちばん早く録音が始まりました。先行シングルとして全米3位。",
     "key_points": [],
     "album_role": null,
-    "audio_file": null,
+    "audio_file": "audio/episode_208_2026-12-20.mp3",
     "duration": null,
-    "published": null,
-    "status": "upcoming"
+    "published": "2026-12-20",
+    "status": "published"
   },
   {
     "id": "pet-sounds-08",
