@@ -4014,19 +4014,19 @@
   },
   {
     "id": "pet-sounds-11",
-    "episode_number": null,
+    "episode_number": 212,
     "series_number": 16,
     "track_number": 11,
     "album_id": "pet-sounds",
     "track_title": "I Just Wasn't Made for These Times",
-    "title": null,
-    "web_summary": null,
+    "title": "時代に合わない心を、誰も使っていない音で",
+    "web_summary": "第11回は11曲目『I Just Wasn't Made for These Times』。才能があると言われながら、どこにもなじめない人の孤独を歌った曲で、Brian Wilson自身の人生と重ねて聴かれてきました。テルミンのような音を使った最初のロックのレコードとされる一曲です。",
     "key_points": [],
     "album_role": null,
-    "audio_file": null,
+    "audio_file": "audio/episode_212_2026-12-30.mp3",
     "duration": null,
-    "published": null,
-    "status": "upcoming"
+    "published": "2026-12-30",
+    "status": "published"
   },
   {
     "id": "pet-sounds-12",
