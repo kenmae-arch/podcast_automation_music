@@ -13,7 +13,7 @@
       <link>https://albumatlas.jp</link>
     </image>
     <language>ja</language>
-    <lastBuildDate>Wed, 30 Dec 2026 02:49:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 02:54:04 +0000</lastBuildDate>
     <itunes:author>Album Deep Dive</itunes:author>
     <itunes:category text="Music"/>
     <itunes:image href="https://media.albumatlas.jp/cover-v2.jpg"/>
@@ -23,6 +23,14 @@
       <itunes:name>Album Deep Dive</itunes:name>
       <itunes:email>k-maekawa-9jt@eagle.sophia.ac.jp</itunes:email>
     </itunes:owner>
+    <item>
+      <title>The Beach Boys『Pet Sounds』全曲解説 #12 お気に入りの音たち『Pet Sounds』</title>
+      <description>海外アーティストの名盤を1曲ずつ深掘りするポッドキャスト。第16弾はThe Beach Boys『Pet Sounds』(1966)。第12回は12曲目、表題曲の『Pet Sounds』。歌のない器楽曲で、もとは「Run James Run」という題で、ジェイムズ・ボンドの映画を思い描いて作られました。回転するスピーカーで揺れるギターと、打楽器として叩かれたコカ・コーラの空き缶。どんな音も選んだ人の手で音楽になることと、「お気に入りの音たち」とも読める題名から、このアルバムの本当の主役を考えます。</description>
+      <guid isPermaLink="false">https://albumatlas.jp/audio/episode_213_2026-12-30.mp3</guid>
+      <enclosure url="https://media.albumatlas.jp/audio/episode_213_2026-12-30.mp3" length="4475967" type="audio/mpeg"/>
+      <pubDate>Wed, 30 Dec 2026 02:54:04 +0000</pubDate>
+      <itunes:image href="https://media.albumatlas.jp/art/petsounds.jpg"/>
+    </item>
     <item>
       <title>The Beach Boys『Pet Sounds』全曲解説 #11 時代に合わない心を、誰も使っていない音で『I Just Wasn't Made for These Times』</title>
       <description>海外アーティストの名盤を1曲ずつ深掘りするポッドキャスト。第16弾はThe Beach Boys『Pet Sounds』(1966)。第11回は11曲目『I Just Wasn't Made for These Times』。才能があると言われながら、どこにもなじめない人の孤独を歌った曲で、Brian Wilson自身の人生と重ねて聴かれてきました。テルミンのような音を使った最初のロックのレコードとされる一曲です。空想科学映画の音だった電子の響きを、ひとりの若者の心の音に変えた発想と、時代に合わない歌がどの時代にも届く理由を解説します。</description>

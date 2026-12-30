@@ -4030,19 +4030,19 @@
   },
   {
     "id": "pet-sounds-12",
-    "episode_number": null,
+    "episode_number": 213,
     "series_number": 16,
     "track_number": 12,
     "album_id": "pet-sounds",
     "track_title": "Pet Sounds",
-    "title": null,
-    "web_summary": null,
+    "title": "お気に入りの音たち",
+    "web_summary": "第12回は12曲目、表題曲の『Pet Sounds』。歌のない器楽曲で、もとは「Run James Run」という題で、ジェイムズ・ボンドの映画を思い描いて作られました。回転するスピーカーで揺れるギターと、打楽器として叩かれたコカ・コーラの空き缶。",
     "key_points": [],
     "album_role": null,
-    "audio_file": null,
+    "audio_file": "audio/episode_213_2026-12-30.mp3",
     "duration": null,
-    "published": null,
-    "status": "upcoming"
+    "published": "2026-12-30",
+    "status": "published"
   },
   {
     "id": "pet-sounds-13",
