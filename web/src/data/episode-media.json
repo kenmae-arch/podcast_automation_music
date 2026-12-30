@@ -1280,15 +1280,37 @@
     "apple_music_track_id": "1440841254"
   },
   "pet-sounds-07": {
-    "podcast_urls": {},
+    "podcast_urls": {
+      "apple_podcasts": "https://podcasts.apple.com/jp/podcast/id6794883065?i=1000808486230"
+    },
     "apple_music_track_id": "1440841256"
   },
   "pet-sounds-08": {
-    "podcast_urls": {},
+    "podcast_urls": {
+      "apple_podcasts": "https://podcasts.apple.com/jp/podcast/id6794883065?i=1000808486061"
+    },
     "apple_music_track_id": "1440841258"
   },
   "pet-sounds-09": {
-    "podcast_urls": {},
+    "podcast_urls": {
+      "apple_podcasts": "https://podcasts.apple.com/jp/podcast/id6794883065?i=1000808486132"
+    },
     "apple_music_track_id": "1440841260"
+  },
+  "pet-sounds-10": {
+    "podcast_urls": {},
+    "apple_music_track_id": "1440841261"
+  },
+  "pet-sounds-11": {
+    "podcast_urls": {},
+    "apple_music_track_id": "1440841263"
+  },
+  "pet-sounds-12": {
+    "podcast_urls": {},
+    "apple_music_track_id": "1440841265"
+  },
+  "pet-sounds-13": {
+    "podcast_urls": {},
+    "apple_music_track_id": "1440841269"
   }
 }
