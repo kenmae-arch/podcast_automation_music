@@ -3998,19 +3998,19 @@
   },
   {
     "id": "pet-sounds-10",
-    "episode_number": null,
+    "episode_number": 211,
     "series_number": 16,
     "track_number": 10,
     "album_id": "pet-sounds",
     "track_title": "Here Today",
-    "title": null,
-    "web_summary": null,
+    "title": "以前の恋人からの、忠告",
+    "web_summary": "第10回は10曲目『Here Today』。かつてその人と付き合っていた男性が、今まさに恋に落ちようとしている新しい恋人に語りかける、少し変わった立場の歌です。主役のように前へ出て動き回るRay Pohlmanのベースと、モノラル版にうっかり残ったスタジオの話し声。",
     "key_points": [],
     "album_role": null,
-    "audio_file": null,
+    "audio_file": "audio/episode_211_2026-12-30.mp3",
     "duration": null,
-    "published": null,
-    "status": "upcoming"
+    "published": "2026-12-30",
+    "status": "published"
   },
   {
     "id": "pet-sounds-11",
