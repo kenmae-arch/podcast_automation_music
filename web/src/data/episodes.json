@@ -4046,18 +4046,18 @@
   },
   {
     "id": "pet-sounds-13",
-    "episode_number": null,
+    "episode_number": 214,
     "series_number": 16,
     "track_number": 13,
     "album_id": "pet-sounds",
     "track_title": "Caroline, No",
-    "title": null,
-    "web_summary": null,
+    "title": "【最終回】大人になりたかった人の、終着点",
+    "web_summary": "第16弾The Beach Boys『Pet Sounds』(1966)の最終回は、13曲目『Caroline, No』。「Carol, I Know」の聞き間違いから生まれた題名、変わってしまった人を見送る歌、そして音楽が消えたあとに残る電車と犬の声。",
     "key_points": [],
     "album_role": null,
-    "audio_file": null,
+    "audio_file": "audio/episode_214_2026-12-30.mp3",
     "duration": null,
-    "published": null,
-    "status": "upcoming"
+    "published": "2026-12-30",
+    "status": "published"
   }
 ]
